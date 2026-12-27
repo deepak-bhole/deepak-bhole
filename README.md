@@ -8,7 +8,7 @@ I build AI systems for real customer problems and take them from prototype to wo
 
 ## Now building
 
-**[OpenToolroom](https://github.com/opentoolroom/opentoolroom)** (in development): an open-source, self-hosted app that turns mechanical drawings into checked data for quoting and inspection. AI reads the drawing, code does the calculations, and an engineer approves the result.
+**OpenToolroom** (in development, code coming soon): an open-source, self-hosted app that turns mechanical drawings into checked data for quoting and inspection. AI reads the drawing, code does the calculations, and an engineer approves the result.
 
 `Python` `FastAPI` `React` `TypeScript`
 
@@ -16,6 +16,7 @@ I build AI systems for real customer problems and take them from prototype to wo
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| **[AI Agent Skills for Mechanical Engineers](https://github.com/deepakbuildsai/mechanical-engineering-skills)** | Open library of 18 skills that let AI agents size shafts, run FEA and check tolerances, using scripts you can run and test yourself. | Python |
 | **[Kafka Clients for Unreal Engine](https://github.com/deepak-bhole/KafkaClientPlugin)** | C++ plugin that connects Unreal Engine projects to Kafka servers. Listed on Fab, Epic Games' marketplace. | C++, Unreal Engine, librdkafka |
 | **[GetSetXplore](https://getsetxplore.com)** | Live running-training app, with a web portal for coaches, clubs and event organisers. 5,000+ downloads within 4 months. | Kotlin, Swift, TypeScript, PostgreSQL, AWS |
 | **Remote assistance with visual AI** | Helps field technicians call an expert and identify equipment parts without internet. Paid prototype, deployed and working. Private code. | Android XR, WebRTC, Python, pgvector, Ollama |
