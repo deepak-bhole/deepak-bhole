@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Deepak Bhole
 
-<!--
-**deepak-bhole/deepak-bhole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Applied AI Engineer | Forward Deployed Engineer**
 
-Here are some ideas to get you started:
+I build AI systems for real customer problems and take them from prototype to working deployment. I am a co-founder at Raft Technologies, with a background in mechanical engineering, XR and full-stack software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://deepakbuildsai.com) · [LinkedIn](https://www.linkedin.com/in/deepak-bhole) · [GetSetXplore](https://getsetxplore.com)
+
+## Now building
+
+**[OpenToolroom](https://github.com/opentoolroom/opentoolroom)** (in development): an open-source, self-hosted app that turns mechanical drawings into checked data for quoting and inspection. AI reads the drawing, code does the calculations, and an engineer approves the result.
+
+`Python` `FastAPI` `React` `TypeScript`
+
+## Selected work
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[Kafka Clients for Unreal Engine](https://github.com/deepak-bhole/KafkaClientPlugin)** | C++ plugin that connects Unreal Engine projects to Kafka servers. Listed on Fab, Epic Games' marketplace. | C++, Unreal Engine, librdkafka |
+| **[GetSetXplore](https://getsetxplore.com)** | Live running-training app, with a web portal for coaches, clubs and event organisers. 5,000+ downloads within 4 months. | Kotlin, Swift, TypeScript, PostgreSQL, AWS |
+| **Remote assistance with visual AI** | Helps field technicians call an expert and identify equipment parts without internet. Paid prototype, deployed and working. Private code. | Android XR, WebRTC, Python, pgvector, Ollama |
+| **AI training plans** | Prototype workflow that creates, reviews and regenerates running plans. Private code. | Python, LangChain, LangGraph, Gemini |
+
+## Tools I use
+
+- **AI:** RAG, AI agents, multimodal AI, object detection, LangChain, LangGraph, Ollama, pgvector
+- **Languages:** Python, TypeScript, SQL, Kotlin, Swift, C++, C#
+- **Backend and cloud:** FastAPI, PostgreSQL, Kafka, Docker, AWS, Google Cloud
+- **Real-time and XR:** WebRTC, Android, OpenXR, Unity, Unreal Engine
+
+## Get in touch
+
+I am happy to talk about applied AI, customer deployments and AI for engineering and manufacturing. Message me on [LinkedIn](https://www.linkedin.com/in/deepak-bhole).
+
+Away from the keyboard, I run marathons and go trekking.
