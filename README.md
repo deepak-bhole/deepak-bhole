@@ -4,7 +4,7 @@
 
 I build AI systems for real customer problems and take them from prototype to working deployment. I am a co-founder at Raft Technologies, with a background in mechanical engineering, XR and full-stack software.
 
-[Portfolio](https://deepakbuildsai.com) · [LinkedIn](https://www.linkedin.com/in/deepak-bhole) · [GetSetXplore](https://getsetxplore.com)
+[Portfolio](https://deepakbuildsai.com) · [LinkedIn](https://www.linkedin.com/in/deepak-bhole) · [GetSetXplore](https://getsetxplore.com) · [Email](mailto:hello@deepakbuildsai.com)
 
 ## Now building
 
@@ -31,6 +31,6 @@ I build AI systems for real customer problems and take them from prototype to wo
 
 ## Get in touch
 
-I am happy to talk about applied AI, customer deployments and AI for engineering and manufacturing. Message me on [LinkedIn](https://www.linkedin.com/in/deepak-bhole).
+I am happy to talk about applied AI, customer deployments and AI for engineering and manufacturing. Email me at [hello@deepakbuildsai.com](mailto:hello@deepakbuildsai.com) or message me on [LinkedIn](https://www.linkedin.com/in/deepak-bhole).
 
 Away from the keyboard, I run marathons and go trekking.
